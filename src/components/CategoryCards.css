@@ -1,0 +1,87 @@
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.category-card {
+  border-radius: 14px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  min-height: 160px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--hover-shadow);
+}
+
+.category-card.pharmacy {
+  background: linear-gradient(135deg, #e8f5f0, #c5e8da);
+}
+
+.category-card.pets {
+  background: linear-gradient(135deg, #fdf4e0, #fde8a8);
+}
+
+.category-card.baby {
+  background: linear-gradient(135deg, #e6f0fb, #c3d9f7);
+}
+
+.category-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.3;
+}
+
+.category-card p {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-top: 6px;
+}
+
+.category-card-btn {
+  margin-top: 16px;
+  background: var(--text-dark);
+  color: var(--white);
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  width: fit-content;
+  transition: background 0.2s;
+}
+
+.category-card-btn:hover {
+  background: #333;
+}
+
+.category-card-emoji {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  font-size: 60px;
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  .category-card {
+    min-height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
